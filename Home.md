@@ -1,4 +1,8 @@
-# M project - DICT
+## M project - DICT
+
+
+
+### Dict란
 
 Dict는 Dictionary(사전)의 줄임말로 메타데이터 연동서버라고 생각할 수 있습니다.
 
@@ -17,6 +21,12 @@ Dict는 API 서버로써 매우 다양한 활용도를 가지고 있습니다.
 Dict 프로젝트를 자신의 서비스에 활용하세요.
 
 
+
+### #Service
+
+>  Platform -> Service -> Group -> Item
+
+Dict 서비스는 다음과 같은 구조를 가지고 있습니다.
 
 
 
