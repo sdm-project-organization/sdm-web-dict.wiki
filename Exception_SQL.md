@@ -18,6 +18,21 @@
 java.sql.SQLException: Unable to load authentication plugin 'caching_sha2_password'.
 ```
 
+#### SQLSyntaxErrorException
+
+- [원인파악]
+  - `save` 에서 발생하는 에러
+  - insert into DICT_GROUP_TB (active_fl, created_dt, depth, desc, disp_nm, disp_ord, editor, enable_fl, group_cd, group_path, service_sq, updated_dt, writer, group_sq) values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  - SQL Error: 1064, SQLState: 42000
+- [해결방안]
+  - @Column(name="`desc`")
+
+```java
+java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'desc, disp_nm, disp_ord, editor, enable_fl, group_cd, group_path, service_sq, up' at line 1
+```
+
+
+
 
 
 #### IllegalArgumentException
@@ -28,3 +43,4 @@ java.sql.SQLException: Unable to load authentication plugin 'caching_sha2_passwo
 ```java
 Parameter value [1] did not match expected type [java.lang.Short (n/a)]; nested exception is java.lang.IllegalArgumentException: Parameter value [1] did not match expected type [java.lang.Short (n/a)]
 ```
+
