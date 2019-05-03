@@ -1,8 +1,8 @@
-# Exception정리
+# Exception
 
+## Spring Exception
 
-
-#### BeanCreationException
+#### #BeanCreationException
 
 - [원인파악]
   - extends JpaRepository<DictServiceTable, String> 과정에서 발생
@@ -26,9 +26,7 @@
 Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'requestMappingHandlerAdapter' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Bean instantiation via factory method failed; nested exception is org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter]: Factory method 'requestMappingHandlerAdapter' threw exception; nested exception is org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'mvcConversionService' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Bean instantiation via factory method failed; nested exception is org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.format.support.FormattingConversionService]: Factory method 'mvcConversionService' threw exception; nested exception is org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dictPlatformRepository': Post-processing of merged bean definition failed; nested exception is java.lang.NoSuchMethodError: javax.persistence.PersistenceContext.synchronization()Ljavax/persistence/SynchronizationType;
 ```
 
-#### 
-
-####UnsatisfiedDependencyException
+#### #UnsatisfiedDependencyException
 
 -  원인파악
   - `platformController` 를 확인하고 Controller에서 원인을 확인할 수 있으나 에러는 상단에서 하단으로 표현되기 때문에

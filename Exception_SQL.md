@@ -1,8 +1,8 @@
-## DB_Exception
+# Exception
 
+## SQL Exception
 
-
-#### SQLException
+#### #SQLException
 
 - [원인파악]
   - MySQL 8.0.4부터 MySQL 서버의 기본 인증 플러그인을 mysql_native_password에서 caching_sha2_password로 변경
@@ -18,7 +18,7 @@
 java.sql.SQLException: Unable to load authentication plugin 'caching_sha2_password'.
 ```
 
-#### SQLSyntaxErrorException
+#### #SQLSyntaxErrorException
 
 - [원인파악]
   - `save` 에서 발생하는 에러
@@ -35,7 +35,7 @@ java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check th
 
 
 
-#### IllegalArgumentException
+#### #IllegalArgumentException
 
 - [해결방안]
   - Entity와 Query의 데이터형이 맞지 않을 때 발생
